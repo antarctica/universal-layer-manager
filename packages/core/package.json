@@ -38,17 +38,17 @@
   },
   "dependencies": {
     "temporal-spec": "^1.0.1",
-    "xstate": "^5.33.2"
+    "xstate": "^5.33.5"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.59.2",
-    "@types/node": "^24.0.0",
-    "@vitest/coverage-v8": "^5.0.1",
-    "camelcase": "^9.0.0",
-    "temporal-polyfill": "^1.0.5",
+    "@microsoft/api-extractor": "^7.61.0",
+    "@types/node": "^24.19.5",
+    "@vitest/coverage-v8": "^5.1.2",
+    "camelcase": "^10.0.0",
+    "temporal-polyfill": "^1.0.9",
     "typescript": "^5.9.3",
-    "vite": "^8.3.1",
-    "vite-plugin-dts": "^5.1.1",
-    "vitest": "^5.0.1"
+    "vite": "^8.4.2",
+    "vite-plugin-dts": "^5.1.2",
+    "vitest": "^5.1.2"
   }
 }
