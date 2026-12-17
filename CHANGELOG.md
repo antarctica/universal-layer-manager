@@ -11,6 +11,18 @@ The scope on each entry names the package that changed.
 Sections are drafted from the commit history with `npm run changelog:draft` and
 edited before release. To see what is pending, run `npm run changelog:preview`.
 
+## [3.3.1] - 2026-12-17
+
+### Added
+
+- **repo**: Open Graph metadata and image for the documentation site
+
+### Changed
+
+- **core**: Needs `xstate` 5.33.5 or later
+
+[3.3.1]: https://github.com/antarctica/universal-layer-manager/compare/v3.3.0...v3.3.1
+
 ## [3.3.0] - 2026-10-09
 
 ### Changed
