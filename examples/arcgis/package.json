@@ -11,19 +11,19 @@
     "check-types": "tsc --noemit -p tsconfig.json"
   },
   "dependencies": {
-    "@arcgis/core": "^5.1.26",
-    "@arcgis/map-components": "^5.1.26",
+    "@arcgis/core": "^5.2.13",
+    "@arcgis/map-components": "^5.2.13",
     "@ulm/arcgis": "*",
     "@ulm/core": "*",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0",
-    "temporal-polyfill": "^1.0.5"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "temporal-polyfill": "^1.0.9"
   },
   "devDependencies": {
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.1",
+    "@vitejs/plugin-react": "^6.3.1",
     "typescript": "^5.9.3",
-    "vite": "^8.3.1"
+    "vite": "^8.4.2"
   }
 }
